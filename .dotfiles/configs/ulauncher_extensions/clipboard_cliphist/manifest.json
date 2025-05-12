@@ -1,0 +1,19 @@
+{
+    "required_api_version": "2",
+    "name": "Clipboard Extension",
+    "description": "Clipboard Extension Using Cliphist",
+    "developer_name": "Paulo Roberto",
+    "icon": "images/icon.png",
+    "options": {
+        "query_debounce": 0.1
+    },
+    "preferences": [
+        {
+            "id": "clipboard_cliphist",
+            "type": "keyword",
+            "name": "Clipboard",
+            "description": "Clipboard keyword",
+            "default_value": "c"
+        }
+    ]
+}
