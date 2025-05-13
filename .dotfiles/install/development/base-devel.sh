@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S base-devel --noconfirm
+sudo apt-get install build-essential cmake

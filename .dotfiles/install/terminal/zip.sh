@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S zip --noconfirm
+sudo apt-get install zip

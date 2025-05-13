@@ -1,2 +1,3 @@
 #!/bin/sh
-yay -S nodejs nodejs-neovim yarn --noconfirm
+sudo apt-get install nodejs npm
+sudo npm install -g neovim

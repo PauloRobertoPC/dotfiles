@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S flameshot --noconfirm
+sudo apt-get install flameshot

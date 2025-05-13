@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S docker lazydocker --noconfirm
+sudo apt-get install docker

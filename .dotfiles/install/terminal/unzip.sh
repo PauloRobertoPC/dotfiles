@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S unzip --noconfirm
+sudo apt-get install unzip

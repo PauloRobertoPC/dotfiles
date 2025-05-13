@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S wget --noconfirm
+sudo apt-get install wget

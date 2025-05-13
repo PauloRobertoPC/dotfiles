@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S curl --noconfirm
+sudo apt-get install curl

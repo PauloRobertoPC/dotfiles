@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S ruby ruby-neovim --noconfirm
+sudo apt-get install ruby ruby-neovim

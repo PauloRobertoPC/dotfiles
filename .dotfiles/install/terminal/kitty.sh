@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S kitty kitty-img --noconfirm
+sudo apt-get install kitty

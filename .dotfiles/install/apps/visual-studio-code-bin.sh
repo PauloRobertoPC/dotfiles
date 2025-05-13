@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S visual-studio-code-bin --noconfirm
+sudo apt-get install visual-studio-code

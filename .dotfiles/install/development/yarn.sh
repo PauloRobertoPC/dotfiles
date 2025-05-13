@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S yarn --noconfirm
+sudo apt-get install yarn

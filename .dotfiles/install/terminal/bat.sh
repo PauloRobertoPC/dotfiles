@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S bat --noconfirm
+sudo apt-get install bat

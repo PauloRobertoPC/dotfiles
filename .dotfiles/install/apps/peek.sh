@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S peek --noconfirm
+sudo apt-get install peek

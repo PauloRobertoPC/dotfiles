@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S git github-cli lazygit --noconfirm
+sudo apt-get install git gh

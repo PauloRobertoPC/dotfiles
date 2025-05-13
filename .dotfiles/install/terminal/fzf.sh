@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S fzf --noconfirm
+sudo apt-get install fzf

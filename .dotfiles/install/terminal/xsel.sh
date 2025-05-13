@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S xsel --noconfirm
+sudo apt-get install xsel

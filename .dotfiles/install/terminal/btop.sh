@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S btop --noconfirm
+sudo apt-get install btop

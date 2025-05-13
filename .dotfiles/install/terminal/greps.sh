@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S ripgrep grep --noconfirm
+sudo apt-get install ripgrep grep

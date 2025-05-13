@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S zsh --noconfirm
+sudo apt-get install zsh

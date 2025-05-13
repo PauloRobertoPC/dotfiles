@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S texlive-full --noconfirm
+sudo apt-get install texlive-full
