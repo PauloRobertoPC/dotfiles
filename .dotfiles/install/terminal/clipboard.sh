@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S wl-clipboard clipster clipman --noconfirm
+#sudo dnf install -y wl-clipboard clipster clipman

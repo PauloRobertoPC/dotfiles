@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S ripgrep grep --noconfirm
+sudo dnf install -y ripgrep grep fd

@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S vim --noconfirm
+sudo dnf install -y vim

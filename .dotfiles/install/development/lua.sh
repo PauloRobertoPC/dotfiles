@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S lua luarocks --noconfirm
+sudo dnf install -y lua luarocks

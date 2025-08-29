@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S fastfetch --noconfirm
+sudo dnf install -y fastfetch

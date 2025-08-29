@@ -1,2 +1,3 @@
 #!/bin/sh
-yay -S texlive-full --noconfirm
+sudo dnf install -y texlive-scheme-full
+

@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S neovim-git --noconfirm
+sudo dnf install -y neovim

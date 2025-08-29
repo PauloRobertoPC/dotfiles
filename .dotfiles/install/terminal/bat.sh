@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S bat --noconfirm
+sudo dnf install -y bat

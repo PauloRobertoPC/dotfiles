@@ -1,2 +1,3 @@
 #!/bin/sh
-yay -S ruby ruby-neovim --noconfirm
+sudo dnf install -y ruby ruby-devel
+gem install neovim

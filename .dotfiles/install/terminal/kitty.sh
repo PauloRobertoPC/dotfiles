@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S kitty kitty-img --noconfirm
+sudo dnf install -y kitty

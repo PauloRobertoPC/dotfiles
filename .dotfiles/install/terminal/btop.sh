@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S btop --noconfirm
+sudo dnf install -y btop

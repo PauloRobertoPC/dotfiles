@@ -46,3 +46,6 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib
 
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/home/pinto/.lmstudio/bin"
+
+. "$HOME/.atuin/bin/env"
+export LIBVIRT_DEFAULT_URI="qemu:///system"

@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S fzf --noconfirm
+sudo dnf install -y fzf

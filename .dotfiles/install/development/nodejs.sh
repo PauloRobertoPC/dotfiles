@@ -1,2 +1,3 @@
 #!/bin/sh
-yay -S nodejs nodejs-neovim yarn --noconfirm
+sudo dnf install -y nodejs npm
+sudo npm install -g neovim

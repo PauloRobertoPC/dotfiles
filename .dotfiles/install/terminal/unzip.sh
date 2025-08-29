@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S unzip --noconfirm
+sudo dnf install -y unzip

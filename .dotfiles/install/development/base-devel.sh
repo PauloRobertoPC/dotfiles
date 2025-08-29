@@ -1,2 +1,3 @@
 #!/bin/sh
-yay -S base-devel --noconfirm
+sudo dnf install -y @development-tools gcc-c++ cmake
+sudo dnf install -y alsa-lib-devel mesa-libGL-devel libX11-devel libXrandr-devel libXi-devel libXcursor-devel libXinerama-devel libatomic

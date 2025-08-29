@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S atuin --noconfirm
+curl --proto '=https' --tlsv1.2 -LsSf https://setup.atuin.sh | sh

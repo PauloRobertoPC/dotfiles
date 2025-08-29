@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S zip --noconfirm
+sudo dnf install -y zip

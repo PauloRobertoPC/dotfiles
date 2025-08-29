@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S imagemagick-full --noconfirm
+sudo dnf install -y ImageMagick

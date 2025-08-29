@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S lsd --noconfirm
+sudo dnf install -y lsd
